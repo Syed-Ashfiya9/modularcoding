@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Home | Modular App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+    .navbar, .footer {
+      padding: 10px 20px;
+      background-color: #222;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .navbar a, .footer a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 10px;
+    }
+    main {
+      padding: 20px;
+    }
+    .btn-group a {
+      display: inline-block;
+      margin-right: 10px;
+      padding: 8px 16px;
+      background: #007bff;
+      color: #fff;
+      border-radius: 4px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <main>
+    <h1>Welcome to the Modular JS App</h1>
+    <p>This app demonstrates signup, login, and todos using ES modules.</p>
+
+    <div class="btn-group">
+      <a href="signup.html">Go to Signup</a>
+      <a href="login.html">Go to Login</a>
+      <a href="todos.html">View Todos</a>
+    </div>
+  </main>
+
+  <div id="footer"></div>
+
+  <script type="module" src="./js/index.js"></script>
+</body>
+</html>

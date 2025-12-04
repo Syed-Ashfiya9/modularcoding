@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login | Modular App</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; }
+    .navbar, .footer {
+      padding: 10px 20px;
+      background-color: #222;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .navbar a { color: #fff; text-decoration: none; margin-left: 10px; }
+    main { padding: 20px; max-width: 400px; margin: 0 auto; }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    input {
+      padding: 8px;
+      font-size: 14px;
+    }
+    button {
+      padding: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <main>
+    <h2>Login</h2>
+    <form id="login-form">
+      <input type="email" name="email" placeholder="Email" />
+      <input type="password" name="password" placeholder="Password" />
+      <button type="submit">Login</button>
+    </form>
+  </main>
+
+  <div id="footer"></div>
+
+  <script type="module" src="./js/login.js"></script>
+</body>
+</html>
